@@ -1,0 +1,16 @@
+{
+  "name": "mm-home-maler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MM Home – Maler Maximilian Hoffmann Website",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/acwebworks2006-design/MalerMaxi.git"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
